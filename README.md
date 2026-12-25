@@ -18,7 +18,7 @@ code/
 The full dataset (78 Touchstone files, extracted parameters, all validation and revision
 analysis results, the HFSS project) is archived on ScienceDB:
 
-> **DOI: [DOI to be added]**
+> **DOI: [https://doi.org/10.57760/sciencedb.01g7v]**
 
 ## Requirements
 
