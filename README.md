@@ -33,7 +33,6 @@ python code/ml_pipeline.py
 python code/closure_validation.py
 ```
 
-The scripts assume the data layout described in the ScienceDB README (`data/`, `s2p/`).
 
 ## License
 
